@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey all, I'm Dan-Smith-175 🌱
 
-<!--
-**Dan-Smith-175/Dan-Smith-175** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · Contributing to open source
 
-Here are some ideas to get you started:
+I'm a machine learning engineer. Powered by coffee and curiosity. Writing from Rosario.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 🔨 Building an open-source library
+- 📚 Learning Perl and Julia
+
+## Things I build with
+
+- Python & Django
+- JavaScript
+- Dart
+- Elixir
+- Swift & iOS
+- TypeScript & React
+
+## Spoken languages
+
+- Learning Czech
+
+## About me
+
+- 🗣️ Learning Greek & German
+- 🌱 Learning French and Czech
+- 🎯 Interested in CSS and automation
+
+_Thanks for reading — feel free to look around._
